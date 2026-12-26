@@ -32,7 +32,6 @@ Eu cirei quatro telas diferente que podem aparecer no seu computador (manhã, ta
 
 <p align="center">
   <h3>Autor</h3> 
- <a href="https://www.facebook.com/profile.php?id=100008836065567" target="_blank">Facebook</a>
  <a href="www.linkedin.com/in/maxwell-santos-2ab722210" target="_blank">Linkedin</a>
  <a href="https://github.com/Maxwell-Santos" target="_blank">GitHub</a>
 </p>
